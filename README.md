@@ -1,6 +1,6 @@
 # 👨‍💻 m4nu.sh   
 
-🚀 ** Junior DevOps Engineer | Cybersecurity Enthusiast | CTF Player | Embedded Systems Developer**
+🚀 ** Junior DevOps Engineer | Cybersecurity Enthusiast | Embedded Systems Developer**
 
 ---
 

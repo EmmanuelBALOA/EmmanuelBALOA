@@ -1,102 +1,74 @@
-# 👨‍💻 m4nu.sh   
+<div align="center">
 
-🚀 ** Junior DevOps Engineer | Cybersecurity Enthusiast | Embedded Systems Developer**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00c853&height=220&section=header&text=m4nu.sh&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Emmanuel%20BALOA&descAlignY=58" width="100%" alt="m4nu.sh"/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=%24+whoami;DevOps+%7C+Cybersecurity+Enthusiast;CTF+Player;Embedded+Systems+Developer;Break+it.+Fix+it.+Repeat." alt="Présentation animée"/>
 
-## 👋 À propos de moi  
-Passionné par les systèmes informatiques, la cybersécurité et l’électronique, je conçois et sécurise des infrastructures allant du **hardware embarqué** jusqu’aux **applications web et systèmes cloud**.
+[![Portfolio](https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=cloudflare&logoColor=white)](https://folio.manubaloa.workers.dev/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emmanuelbaloa@gmail.com)
 
-🎯 Objectif : maîtriser toute la chaîne technique  
-➡️ **du circuit électronique → backend → déploiement sécurisé (DevOps)**  
+</div>
 
-💡 Centres d’intérêt :  
-- 🔐 Cybersécurité offensive (Ethical Hacking, CTF)  
-- ⚙️ DevOps & Cloud  
-- 🌐 Backend scalable  
-- 📡 IoT & systèmes embarqués  
+## 👨‍💻 `cat about.yml`
 
----
+```yaml
+nom: Emmanuel BALOA
+alias: m4nu.sh
+mission: "Maîtriser toute la chaîne : circuit → backend → déploiement sécurisé"
+focus:
+  - 🔐 Ethical Hacking & CTF
+  - ⚙️ DevOps & Cloud
+  - 🌐 Backend scalable
+  - 📡 IoT & systèmes embarqués
+```
 
-## 🎯 Domaines d’expertise  
+## 🛠️ Arsenal
 
-### 🔐 Cybersécurité & Ethical Hacking  
-- Pentest Web / Réseau / Système  
-- Analyse de vulnérabilités  
-- CTF (Crypto, Reverse, Stegano, Web)  
-- Outils : Kali Linux, Metasploit, Burp Suite, Wireshark  
+<div align="center">
 
----
+**Langages & Web**
 
-### ⚙️ DevOps & Systèmes  
-- Administration Linux & VPS  
-- Déploiement d’applications  
-- CI/CD (bases)  
-- Docker (conteneurisation)  
-- Sécurisation des infrastructures  
+<img src="https://skillicons.dev/icons?i=py,c,cpp,js,ts,html,css,bootstrap,django" alt="Python, C, C++, JavaScript, TypeScript, HTML, CSS, Bootstrap, Django"/>
 
----
+**DevOps, Cloud & IoT**
 
-### 🌐 Développement Backend & Web  
-- Django / API REST  
-- HTML, CSS, JavaScript  
-- Bases de données SQL  
-- Applications web sécurisées  
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,git,nginx,cloudflare,workers,arduino,raspberrypi" alt="Linux, Bash, Docker, Git, Nginx, Cloudflare Workers, Arduino, Raspberry Pi"/>
 
----
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
 
-### 📡 Électronique & IoT  
-- Arduino, ESP32, Raspberry Pi  
-- C / C++ embarqué  
-- Systèmes connectés  
-- Domotique & prototypage  
+**Cybersécurité**
 
----
+![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 
-## 🛠️ Stack Technique  
+</div>
 
-**Langages :**  
-`Python` `C/C++` `JavaScript` `SQL`  
+## 🚀 Ce que je fais
 
-**Web :**  
-`Django` `REST API` `HTML` `CSS` `Bootstrap`  
+| 🔐 Sécurité | ⚙️ DevOps | 🌐 Backend | 📡 Embarqué |
+|---|---|---|---|
+| Pentest web, réseau, système | Administration Linux & VPS | Django & API REST | ESP32, Arduino, Raspberry Pi |
+| Analyse de vulnérabilités | Docker & CI/CD (bases) | Bases de données SQL | C / C++ embarqué |
+| CTF : crypto, reverse, stégano, web | Durcissement d'infrastructures | Applications web sécurisées | Domotique & prototypage |
 
-**DevOps & Systèmes :**  
-`Linux` `Docker` `Git` `Nginx`  
+## 🌱 En cours d'exploration
 
-**Cybersécurité :**  
-`Kali Linux` `Metasploit` `Burp Suite` `Wireshark`  
+`DevOps avancé & Cloud` `Red Team / Blue Team` `Sécurité des API` `Architecture distribuée` `Agents IA & sécurité`
 
-**IoT :**  
-`Arduino` `ESP32` `Raspberry Pi`  
+## 📊 Metrics
 
----
+<div align="center">
 
-## 🧠 Projets & Expériences  
+<img src="./github-metrics.svg" alt="Métriques GitHub" width="100%"/>
 
-- 🔐 Résolution de challenges CTF (crypto, stegano, reverse)  
-- 🌐 Développement d’applications web sécurisées avec Django  
-- 📡 Projets IoT (domotique intelligente)  
-- ⚙️ Déploiement de services sur VPS  
-- 🧪 Labs de cybersécurité (attaques & défenses)  
+<img src="https://streak-stats.demolab.com?user=EmmanuelBALOA&theme=github-dark-blue&hide_border=true" alt="Série de contributions"/>
 
----
+> *"Secure the system. Automate everything. Break it. Fix it. Repeat."*
 
-## 🌱 En cours d’apprentissage  
-- DevOps avancé & Cloud  
-- Red Team / Blue Team  
-- Sécurité des API  
-- Architecture distribuée  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,100:0d1117&height=110&section=footer" width="100%" alt=""/>
 
----
-
-## 📫 Contact  
-
-📧 Email : emmanuelbaloa@gmail.com  
-💼 LinkedIn : Emmanuel BALOA  
-
----
-
-## ⚡ Dev Quote  
-
-> *"Secure the system. Automate everything. Break it. Fix it. Repeat."*  
+</div>
